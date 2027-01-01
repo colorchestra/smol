@@ -5,7 +5,7 @@ description = "Minimal Hugo theme using a Monospace font and without any trackin
 homepage = "https://github.com/colorchestra/smol"
 tags = ["blog", "minimal", "monospace", "dark mode", "simple", "clean", "light", "responsive", "fast", "no-js", "no-tracking", "privacy"]
 features = ["blog", "privacy", "responsive", "fast"]
-min_version = "0.20"
+min_version = "0.158.0"
 
 [author]
   name = "morph"
